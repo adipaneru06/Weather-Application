@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    /* Mesh Gradient Background */
+    background-color: #080710;
+    /* background: radial-gradient(circle at 50% 50%, #1a2a6c, #b21f1f, #fdbb2d); */
+    background-image:url(background.jpeg);
+    background-size: 100% 100%;
+    animation: gradientBG 15s ease infinite;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.weather-app {
+    width: 400px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    /* backdrop-filter: blur(25px); */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2);
+    padding: 40px;
+    text-align: center;
+    color: #fff;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    outline: none;
+    padding: 15px 20px;
+    border-radius: 15px;
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+input:focus {
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    background: #fff;
+    color: #000;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+button:hover {
+    background: #fdbb2d;
+    transform: scale(1.02);
+}
+
+/* Weather Display Styling */
+.temp {
+    font-size: 5rem;
+    font-weight: 700;
+    margin: 10px 0;
+    background: -webkit-linear-gradient(#fff, #ccc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.city {
+    font-size: 1.4rem;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+.details-grid {
+    display: flex;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+#icon-container img {
+    width: 100px;
+    filter: drop-shadow(0 0 10px rgba(255,255,255,0.5));
+}   
